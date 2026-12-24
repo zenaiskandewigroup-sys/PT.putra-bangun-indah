@@ -248,16 +248,17 @@
     "title": "Mari mulai percakapan.",
     "description": "Untuk informasi perusahaan, kerja sama, atau pembahasan kebutuhan proyek, silakan hubungi kami.",
     "companyName": "PT. Putra Bangun Indah",
-    "address": "[Alamat perusahaan — isi melalui clientConfig]",
-    "phone": "[Nomor telepon — isi melalui clientConfig]",
-    "email": "[Email perusahaan — isi melalui clientConfig]",
-    "whatsapp": "",
-    "instagram": "",
-    "linkedin": "",
-    "mapsUrl": "",
+    "address": "Jl. Jenderal Sudirman No. 88, Gedung PBI Center Lt. 5, Jakarta Selatan 12190",
+    "phone": "+62 21 0000 0000",
+    "email": "halo@putrabangunindah.co.id",
+    "whatsapp": "6281200000000",
+    "instagram": "@putrabangunindah.id",
+    "linkedin": "https://www.linkedin.com/company/putra-bangun-indah",
+    "mapsUrl": "https://maps.google.com/?q=Jakarta+Selatan",
     "formEnabled": false,
-    "formNote": "Formulir kontak dapat diaktifkan setelah endpoint/backend ditentukan."
+    "formNote": "Tim engineering kami siap meninjau kebutuhan proyek, gambar kerja, maupun jadwal survei lokasi Anda."
   },
+
   "footer": {
     "copyright": "© 2026 PT. Putra Bangun Indah. All rights reserved.",
     "credit": "Website crafted by ZIGFT Studio.",
