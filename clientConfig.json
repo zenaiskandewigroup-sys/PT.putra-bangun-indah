@@ -40,7 +40,11 @@
       "footer": "#111416"
     },
     "fontHeading": "Manrope",
+    "fontHeadingWeights": "400;500;600;700;800",
     "fontBody": "DM Sans",
+    "fontBodyWeights": "400;500;600;700",
+    "loadGoogleFonts": true,
+    "fontsUrl": "",
     "radius": "4px",
     "showAnnouncementBar": true,
     "announcementText": "PT. PUTRA BANGUN INDAH  /  CONSTRUCTION & CONTRACTOR",
@@ -48,6 +52,7 @@
     "enableAnimations": true
   },
   "header": {
+    "homeHref": "#beranda",
     "eyebrow": "CONSTRUCTION COMPANY",
     "ctaLabel": "Konsultasikan Proyek",
     "ctaHref": "#kontak",
@@ -101,7 +106,8 @@
     "imageAlt": "Dokumentasi proyek konstruksi PT. Putra Bangun Indah",
     "overlay": 0.48,
     "sideNote": "CONSTRUCTION\nWITH INTEGRITY",
-    "bottomLabel": "COMPANY PROFILE / 2026"
+    "bottomLabel": "COMPANY PROFILE / 2026",
+    "overlayColor": "#0A0D0F"
   },
   "intro": {
     "enabled": true,
@@ -157,13 +163,13 @@
       }
     ]
   },
-
   "projects": {
     "enabled": true,
     "eyebrow": "03 / SELECTED WORK",
     "title": "Pekerjaan yang berbicara melalui hasil.",
     "description": "Rekam jejak pembangunan gedung komersial, fasilitas industri, renovasi korporasi, hingga infrastruktur.",
     "layout": "editorial-grid",
+    "overlayColor": "#0A0D0F",
     "items": [
       {
         "title": "Gedung Perkantoran Senayan Hub",
@@ -203,7 +209,6 @@
       }
     ]
   },
-
   "values": {
     "enabled": true,
     "eyebrow": "04 / OUR APPROACH",
@@ -252,13 +257,28 @@
     "phone": "+62 21 0000 0000",
     "email": "halo@putrabangunindah.co.id",
     "whatsapp": "6281200000000",
+    "whatsappMessage": "Halo, saya ingin mendiskusikan kebutuhan proyek konstruksi.",
     "instagram": "@putrabangunindah.id",
-    "linkedin": "https://www.linkedin.com/company/putra-bangun-indah",
+    "linkedin": "putra-bangun-indah",
+    "linkedinType": "company",
     "mapsUrl": "https://maps.google.com/?q=Jakarta+Selatan",
     "formEnabled": false,
-    "formNote": "Tim engineering kami siap meninjau kebutuhan proyek, gambar kerja, maupun jadwal survei lokasi Anda."
+    "formEndpoint": "",
+    "formNote": "Tim engineering kami siap meninjau kebutuhan proyek, gambar kerja, maupun jadwal survei lokasi Anda.",
+    "formFields": {
+      "nameLabel": "Nama",
+      "namePlaceholder": "Nama lengkap Anda",
+      "companyLabel": "Perusahaan / Instansi",
+      "companyPlaceholder": "Opsional",
+      "messageLabel": "Ringkasan Proyek",
+      "messagePlaceholder": "Lokasi, estimasi luas, atau kebutuhan pekerjaan",
+      "submitLabel": "Kirim Pesan",
+      "sendingText": "Mengirim…",
+      "successText": "Pesan terkirim. Tim kami akan segera menghubungi Anda.",
+      "errorText": "Pesan belum terkirim. Silakan coba lagi atau hubungi lewat WhatsApp.",
+      "waSuccessText": "Membuka WhatsApp dengan pesan Anda…"
+    }
   },
-
   "footer": {
     "copyright": "© 2026 PT. Putra Bangun Indah. All rights reserved.",
     "credit": "Website crafted by ZIGFT Studio.",
@@ -282,21 +302,31 @@
     "introImageFallback": "PROJECT DOCUMENTATION",
     "contactEyebrow": "PROJECT INQUIRY",
     "contactPanelTitle": "Let's discuss your next project.",
-    "backToTop": "Kembali ke atas",
-    "footerCredit": "Website crafted by ZIGFT Studio.",
     "contactCompany": "Perusahaan",
     "contactAddress": "Alamat",
     "contactPhone": "Telepon",
     "contactEmail": "Email",
+    "contactInstagram": "Instagram",
+    "contactLinkedin": "LinkedIn",
     "whatsappCta": "Hubungi via WhatsApp",
     "mapsCta": "Lihat lokasi perusahaan",
     "menuOpen": "Buka navigasi",
     "menuClose": "Tutup navigasi",
-    "scrollHint": "SCROLL TO EXPLORE ↓"
+    "floatingAriaLabel": "Hubungi via WhatsApp"
   },
   "demo": {
     "showRibbon": true,
     "ribbonText": "demo website by ZIGFT studio",
-    "footerCredit": "Website crafted by ZIGFT Studio."
-  }
+    "background": "#171A1D",
+    "textColor": "#F3F3F0"
+  },
+  "sectionOrder": [
+    "hero",
+    "intro",
+    "services",
+    "projects",
+    "values",
+    "closing",
+    "contact"
+  ]
 }
