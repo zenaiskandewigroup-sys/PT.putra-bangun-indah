@@ -132,7 +132,7 @@
     "enabled": true,
     "eyebrow": "02 / WHAT WE DO",
     "title": "Solusi konstruksi untuk kebutuhan Anda.",
-    "description": "Ruang lingkup layanan dapat disesuaikan dengan kompetensi dan kebutuhan aktual perusahaan.",
+    "description": "Mendukung pembangunan komersial dan industri dari tahap perencanaan teknis hingga serah terima proyek tepat mutu dan waktu.",
     "items": [
       {
         "number": "01",
@@ -157,51 +157,53 @@
       }
     ]
   },
+
   "projects": {
     "enabled": true,
     "eyebrow": "03 / SELECTED WORK",
     "title": "Pekerjaan yang berbicara melalui hasil.",
-    "description": "Dokumentasi proyek dan pekerjaan pilihan PT. Putra Bangun Indah.",
+    "description": "Rekam jejak pembangunan gedung komersial, fasilitas industri, renovasi korporasi, hingga infrastruktur.",
     "layout": "editorial-grid",
     "items": [
       {
-        "title": "Nama Proyek 01",
+        "title": "Gedung Perkantoran Senayan Hub",
         "category": "Konstruksi",
-        "location": "Lokasi proyek",
+        "location": "Jakarta Selatan",
         "year": "2026",
         "image": "gambar/proyek-1.jpg",
-        "imageAlt": "Dokumentasi proyek konstruksi 01",
-        "description": "Tambahkan deskripsi singkat proyek melalui konfigurasi."
+        "imageAlt": "Konstruksi struktur Gedung Perkantoran Senayan Hub",
+        "description": "Pekerjaan struktur beton bertulang dan fasad gedung perkantoran 8 lantai seluas 6.400 m²."
       },
       {
-        "title": "Nama Proyek 02",
+        "title": "Gudang Logistik Karawang Barat",
         "category": "Pembangunan",
-        "location": "Lokasi proyek",
-        "year": "2026",
+        "location": "Karawang",
+        "year": "2025",
         "image": "gambar/proyek-2.jpg",
-        "imageAlt": "Dokumentasi proyek konstruksi 02",
-        "description": "Tambahkan deskripsi singkat proyek melalui konfigurasi."
+        "imageAlt": "Pembangunan Gudang Logistik Karawang Barat",
+        "description": "Pembangunan fasilitas pergudangan baja bentang lebar beserta area bongkar muat dan utilitas kawasan."
       },
       {
-        "title": "Nama Proyek 03",
+        "title": "Revitalisasi Showroom Sudirman",
         "category": "Renovasi",
-        "location": "Lokasi proyek",
-        "year": "2026",
+        "location": "Jakarta Pusat",
+        "year": "2025",
         "image": "gambar/proyek-3.jpg",
-        "imageAlt": "Dokumentasi proyek konstruksi 03",
-        "description": "Tambahkan deskripsi singkat proyek melalui konfigurasi."
+        "imageAlt": "Renovasi interior dan fasad Showroom Sudirman",
+        "description": "Peremajaan fasad, penataan ulang ruang dalam, dan pembaruan sistem MEP untuk ruang pamer aktif."
       },
       {
-        "title": "Nama Proyek 04",
+        "title": "Jembatan Akses Kawasan Industri",
         "category": "Infrastruktur",
-        "location": "Lokasi proyek",
-        "year": "2026",
+        "location": "Bekasi",
+        "year": "2024",
         "image": "gambar/proyek-4.jpg",
-        "imageAlt": "Dokumentasi proyek konstruksi 04",
-        "description": "Tambahkan deskripsi singkat proyek melalui konfigurasi."
+        "imageAlt": "Pembangunan struktur rangka baja jembatan akses kawasan industri",
+        "description": "Pemasangan struktur rangka baja jembatan akses logistik lengkap dengan penguatan abutment dan drainase."
       }
     ]
   },
+
   "values": {
     "enabled": true,
     "eyebrow": "04 / OUR APPROACH",
