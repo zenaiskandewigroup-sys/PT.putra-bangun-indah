@@ -5,7 +5,7 @@
     "tagline": "Building with Purpose. Delivering with Precision.",
     "description": "PT. Putra Bangun Indah — company profile kontraktor dan layanan konstruksi.",
     "language": "id-ID",
-    "baseUrl": "",
+    "baseUrl": "https://ptputra-bangun-indah.vercel.app",
     "favicon": "gambar/logo.png",
     "logo": "gambar/logo.png",
     "logoAlt": "Logo PT. Putra Bangun Indah",
@@ -25,7 +25,7 @@
     "robots": "index, follow",
     "ogImage": "gambar/og-image.jpg",
     "twitterCard": "summary_large_image",
-    "canonical": ""
+    "canonical": "https://ptputra-bangun-indah.vercel.app/"
   },
   "design": {
     "colors": {
