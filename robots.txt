@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ptputra-bangun-indah.vercel.app/sitemap.xml
